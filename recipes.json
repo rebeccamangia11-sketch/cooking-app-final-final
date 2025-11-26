@@ -1,0 +1,717 @@
+[
+  {
+    "name": "Scrambled Eggs with Tomato",
+    "ingredients": [
+      "egg",
+      "tomato",
+      "oil",
+      "salt",
+      "sugar"
+    ],
+    "cook_time": 10,
+    "difficulty": "Easy",
+    "cuisine": "Chinese",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Beat the eggs with a pinch of salt and sugar. Stir-fry sliced tomato in oil, then add the eggs and cook gently while stirring."
+  },
+  {
+    "name": "Kung Pao Chicken",
+    "ingredients": [
+      "chicken",
+      "peanut",
+      "onion",
+      "carrot",
+      "soy sauce",
+      "oil"
+    ],
+    "cook_time": 20,
+    "difficulty": "Medium",
+    "cuisine": "Chinese",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Stir-fry diced chicken in hot oil. Add onion and carrot, then peanuts and soy sauce. Cook until the sauce slightly thickens."
+  },
+  {
+    "name": "Egg Toast",
+    "ingredients": [
+      "bread",
+      "egg",
+      "oil",
+      "salt"
+    ],
+    "cook_time": 5,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Beat the egg with salt. Dip bread slices into the egg mixture and fry in a pan with a bit of oil until golden on both sides."
+  },
+  {
+    "name": "Beef and Potato Stew",
+    "ingredients": [
+      "beef",
+      "potato",
+      "onion",
+      "water",
+      "salt"
+    ],
+    "cook_time": 40,
+    "difficulty": "Medium",
+    "cuisine": "Western",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Brown the beef with sliced onion. Add diced potatoes, water and salt. Simmer until the beef is tender and the potatoes are cooked."
+  },
+  {
+    "name": "Vegetable Salad",
+    "ingredients": [
+      "lettuce",
+      "cucumber",
+      "tomato",
+      "cheese",
+      "olive oil"
+    ],
+    "cook_time": 5,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Chop lettuce, cucumber and tomato. Toss with crumbled cheese and drizzle with olive oil. Season with salt if desired."
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "ingredients": [
+      "chicken",
+      "noodles",
+      "carrot",
+      "onion",
+      "water",
+      "salt"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Global",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Boil chicken pieces with onion and carrot in water. Add noodles and salt, then cook until the noodles are tender."
+  },
+  {
+    "name": "Garlic Fried Rice",
+    "ingredients": [
+      "rice",
+      "egg",
+      "garlic",
+      "soy sauce",
+      "oil",
+      "spring onion"
+    ],
+    "cook_time": 15,
+    "difficulty": "Easy",
+    "cuisine": "Chinese",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Stir-fry minced garlic in oil. Add cooked rice and soy sauce, then push to the side and scramble the egg. Mix everything and top with spring onion."
+  },
+  {
+    "name": "Mapo Tofu (Student Version)",
+    "ingredients": [
+      "tofu",
+      "minced pork",
+      "chili paste",
+      "garlic",
+      "soy sauce",
+      "water"
+    ],
+    "cook_time": 25,
+    "difficulty": "Medium",
+    "cuisine": "Chinese",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Stir-fry minced pork with garlic and chili paste. Add cubed tofu, soy sauce and a bit of water. Simmer gently for a few minutes."
+  },
+  {
+    "name": "Quick Stir-Fried Vegetables",
+    "ingredients": [
+      "broccoli",
+      "carrot",
+      "bell pepper",
+      "soy sauce",
+      "oil",
+      "garlic"
+    ],
+    "cook_time": 12,
+    "difficulty": "Easy",
+    "cuisine": "Chinese",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Heat oil and fry garlic until fragrant. Add sliced vegetables and stir-fry on high heat. Finish with soy sauce and a splash of water."
+  },
+  {
+    "name": "Pasta Carbonara (Light Version)",
+    "ingredients": [
+      "pasta",
+      "egg",
+      "bacon",
+      "parmesan",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 20,
+    "difficulty": "Medium",
+    "cuisine": "Western",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Cook pasta. Fry bacon until crisp. Mix egg with grated parmesan. Combine pasta with bacon off the heat, then add the egg mixture and toss quickly."
+  },
+  {
+    "name": "Grilled Cheese Sandwich",
+    "ingredients": [
+      "bread",
+      "cheese",
+      "butter"
+    ],
+    "cook_time": 8,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Butter the bread slices, place cheese in between and toast in a pan until the bread is golden and the cheese is melted."
+  },
+  {
+    "name": "One-Pan Chicken and Potatoes",
+    "ingredients": [
+      "chicken",
+      "potato",
+      "garlic",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 35,
+    "difficulty": "Medium",
+    "cuisine": "Western",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Cut potatoes into cubes and mix with chicken pieces, olive oil, garlic, salt and pepper. Bake or roast in a pan until cooked through."
+  },
+  {
+    "name": "Mediterranean Pasta Salad",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "cucumber",
+      "olive",
+      "feta cheese",
+      "olive oil"
+    ],
+    "cook_time": 18,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Cook pasta and let it cool. Mix with chopped tomato, cucumber, olives and crumbled feta. Dress with olive oil and a bit of salt."
+  },
+  {
+    "name": "Simple Shakshuka",
+    "ingredients": [
+      "egg",
+      "tomato",
+      "onion",
+      "garlic",
+      "olive oil",
+      "paprika"
+    ],
+    "cook_time": 25,
+    "difficulty": "Medium",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Cook onion and garlic in olive oil, add chopped tomato and paprika to make a thick sauce. Crack eggs on top and cook until the whites are set."
+  },
+  {
+    "name": "Greek-Style Chickpea Bowl",
+    "ingredients": [
+      "chickpeas",
+      "tomato",
+      "cucumber",
+      "olive oil",
+      "lemon",
+      "feta cheese"
+    ],
+    "cook_time": 15,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Rinse chickpeas and mix with chopped tomato and cucumber. Add olive oil and lemon juice, then top with crumbled feta."
+  },
+  {
+    "name": "Baked Fish with Herbs",
+    "ingredients": [
+      "white fish",
+      "olive oil",
+      "lemon",
+      "garlic",
+      "parsley",
+      "salt"
+    ],
+    "cook_time": 30,
+    "difficulty": "Hard",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "pescetarian",
+      "omnivore"
+    ],
+    "instructions": "Place fish in a baking dish, drizzle with olive oil and lemon juice, add minced garlic, parsley and salt. Bake until the fish is flaky."
+  },
+  {
+    "name": "Lentil Soup",
+    "ingredients": [
+      "lentils",
+      "carrot",
+      "celery",
+      "onion",
+      "tomato",
+      "water",
+      "salt"
+    ],
+    "cook_time": 35,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Sauté onion, carrot and celery, then add lentils, tomato, water and salt. Simmer until the lentils are tender."
+  },
+  {
+    "name": "Tomato Basil Pasta",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "garlic",
+      "olive oil",
+      "basil",
+      "salt"
+    ],
+    "cook_time": 20,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Cook pasta. In a pan cook garlic and tomato in olive oil, add basil, then toss with the pasta and season with salt."
+  },
+  {
+    "name": "Veggie Stir-Fry Noodles",
+    "ingredients": [
+      "noodles",
+      "broccoli",
+      "carrot",
+      "bell pepper",
+      "soy sauce",
+      "oil",
+      "garlic"
+    ],
+    "cook_time": 18,
+    "difficulty": "Easy",
+    "cuisine": "Chinese",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Stir-fry vegetables and garlic in oil, add cooked noodles and soy sauce, toss everything together on high heat."
+  },
+  {
+    "name": "Tuna Salad Wrap",
+    "ingredients": [
+      "tuna",
+      "tortilla",
+      "lettuce",
+      "tomato",
+      "mayonnaise"
+    ],
+    "cook_time": 10,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "pescetarian"
+    ],
+    "instructions": "Mix tuna with mayonnaise, then wrap it with lettuce and tomato inside a tortilla."
+  },
+  {
+    "name": "Chickpea Curry",
+    "ingredients": [
+      "chickpeas",
+      "onion",
+      "garlic",
+      "tomato",
+      "curry powder",
+      "oil",
+      "water"
+    ],
+    "cook_time": 30,
+    "difficulty": "Medium",
+    "cuisine": "Global",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Cook onion and garlic in oil, add curry powder and tomato, then chickpeas and water. Simmer until thick."
+  },
+  {
+    "name": "Mushroom Risotto",
+    "ingredients": [
+      "rice",
+      "mushroom",
+      "onion",
+      "vegetable broth",
+      "butter",
+      "parmesan"
+    ],
+    "cook_time": 35,
+    "difficulty": "Medium",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Cook onion and mushrooms in butter, add rice and then vegetable broth a little at a time, stirring until creamy. Finish with parmesan."
+  },
+  {
+    "name": "Baked Salmon with Lemon",
+    "ingredients": [
+      "salmon",
+      "lemon",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "pescetarian"
+    ],
+    "instructions": "Place salmon on a tray, drizzle with olive oil and lemon juice, season with salt and pepper, and bake until cooked through."
+  },
+  {
+    "name": "Avocado Toast with Egg",
+    "ingredients": [
+      "bread",
+      "avocado",
+      "egg",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 12,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Toast the bread, mash avocado on top, and finish with a fried or poached egg, salt and pepper."
+  },
+  {
+    "name": "Caprese Sandwich",
+    "ingredients": [
+      "bread",
+      "tomato",
+      "mozzarella",
+      "basil",
+      "olive oil",
+      "salt"
+    ],
+    "cook_time": 10,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Layer tomato, mozzarella and basil in bread, drizzle with olive oil and season with salt."
+  },
+  {
+    "name": "Spinach and Feta Omelette",
+    "ingredients": [
+      "egg",
+      "spinach",
+      "feta cheese",
+      "oil",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 12,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Cook spinach in a pan, add beaten eggs and feta, season and fold into an omelette."
+  },
+  {
+    "name": "Turkey Veggie Bowl",
+    "ingredients": [
+      "rice",
+      "turkey",
+      "broccoli",
+      "carrot",
+      "soy sauce",
+      "oil"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Global",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Cook turkey pieces in oil, add vegetables and soy sauce, serve over rice."
+  },
+  {
+    "name": "Peanut Butter Banana Oats",
+    "ingredients": [
+      "oats",
+      "milk",
+      "banana",
+      "peanut butter"
+    ],
+    "cook_time": 10,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Cook oats with milk, then top with sliced banana and a spoon of peanut butter."
+  },
+  {
+    "name": "Roasted Veggie Traybake",
+    "ingredients": [
+      "potato",
+      "carrot",
+      "zucchini",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "cook_time": 35,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Cut vegetables into chunks, coat with olive oil, salt and pepper, and roast until golden."
+  },
+  {
+    "name": "Shrimp Garlic Pasta",
+    "ingredients": [
+      "pasta",
+      "shrimp",
+      "garlic",
+      "olive oil",
+      "parsley",
+      "salt"
+    ],
+    "cook_time": 20,
+    "difficulty": "Medium",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "pescetarian"
+    ],
+    "instructions": "Cook pasta. In a pan cook shrimp with garlic and olive oil, then toss with pasta and parsley."
+  },
+  {
+    "name": "Falafel Pita",
+    "ingredients": [
+      "falafel",
+      "pita",
+      "lettuce",
+      "tomato",
+      "yogurt"
+    ],
+    "cook_time": 15,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Warm falafel and pita, then fill with lettuce, tomato and yogurt sauce."
+  },
+  {
+    "name": "Quinoa Buddha Bowl",
+    "ingredients": [
+      "quinoa",
+      "chickpeas",
+      "spinach",
+      "carrot",
+      "olive oil",
+      "lemon"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Global",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Cook quinoa, then top with chickpeas, spinach and carrot. Dress with olive oil and lemon juice."
+  },
+  {
+    "name": "Fried Rice with Shrimp",
+    "ingredients": [
+      "rice",
+      "shrimp",
+      "egg",
+      "peas",
+      "soy sauce",
+      "oil"
+    ],
+    "cook_time": 18,
+    "difficulty": "Medium",
+    "cuisine": "Chinese",
+    "diet": [
+      "pescetarian"
+    ],
+    "instructions": "Stir-fry shrimp and peas, add rice and soy sauce, then push to the side and scramble egg before mixing."
+  },
+  {
+    "name": "Stuffed Bell Peppers",
+    "ingredients": [
+      "bell pepper",
+      "rice",
+      "tomato",
+      "onion",
+      "cheese",
+      "olive oil"
+    ],
+    "cook_time": 40,
+    "difficulty": "Medium",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Stuff bell peppers with a mixture of cooked rice, tomato and onion, top with cheese and bake."
+  },
+  {
+    "name": "Greek Yogurt Parfait",
+    "ingredients": [
+      "yogurt",
+      "granola",
+      "berries",
+      "honey"
+    ],
+    "cook_time": 5,
+    "difficulty": "Easy",
+    "cuisine": "Western",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Layer yogurt, granola and berries in a glass, then drizzle with honey."
+  },
+  {
+    "name": "Pesto Pasta with Chicken",
+    "ingredients": [
+      "pasta",
+      "chicken",
+      "pesto",
+      "parmesan"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "omnivore"
+    ],
+    "instructions": "Cook pasta and chicken, then mix with pesto and top with parmesan."
+  },
+  {
+    "name": "Hummus and Veggie Wrap",
+    "ingredients": [
+      "tortilla",
+      "hummus",
+      "lettuce",
+      "cucumber",
+      "carrot"
+    ],
+    "cook_time": 10,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Spread hummus on a tortilla, add sliced vegetables and roll into a wrap."
+  },
+  {
+    "name": "Couscous with Roasted Vegetables",
+    "ingredients": [
+      "couscous",
+      "zucchini",
+      "eggplant",
+      "tomato",
+      "olive oil",
+      "salt"
+    ],
+    "cook_time": 25,
+    "difficulty": "Easy",
+    "cuisine": "Mediterranean",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Roast vegetables with olive oil and salt, then mix with cooked couscous."
+  },
+  {
+    "name": "Egg Fried Noodles",
+    "ingredients": [
+      "noodles",
+      "egg",
+      "spring onion",
+      "soy sauce",
+      "oil"
+    ],
+    "cook_time": 15,
+    "difficulty": "Easy",
+    "cuisine": "Chinese",
+    "diet": [
+      "vegetarian"
+    ],
+    "instructions": "Stir-fry cooked noodles with egg, spring onion and soy sauce."
+  },
+  {
+    "name": "Vegetable Lentil Stew",
+    "ingredients": [
+      "lentils",
+      "potato",
+      "carrot",
+      "celery",
+      "tomato",
+      "water",
+      "salt"
+    ],
+    "cook_time": 40,
+    "difficulty": "Medium",
+    "cuisine": "Global",
+    "diet": [
+      "vegan",
+      "vegetarian"
+    ],
+    "instructions": "Cook vegetables and lentils together in water with tomato and salt until everything is soft and thick."
+  }
+]
